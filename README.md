@@ -20,7 +20,7 @@ I'm sharpening my problem-solving skills with **Data Structures and Algorithms**
 
 Expanding expertise in Advanced **Python Programming, Data Structures and Algorithms and Generative AI Integration**
 
-##💼 Professional Experience
+## 💼 Professional Experience
 
 Python Full Stack Developer **Intern @ Dhee Coding Lab!** Currently undergoing **Python Full Stack development training.**
 Building practical development skills through hands-on learning and projects.
