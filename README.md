@@ -10,7 +10,7 @@ I'm sharpening my problem-solving skills with **Data Structures and Algorithms**
   
 ## 🛠️ Tech Stack  
   
-**Languages:** Python, JavaScript  
+**Backend:** Python, Django, FsatAPI  
 **Frontend:** React, JavaScript, CSS3, HTML5  
 **Database:** MySQL,  
 **Tools:** Git, GitHub  
