@@ -4,7 +4,7 @@
   
 ## 👨‍💻 About Me  
   
-I'm an **MCA student at Garden City University** building Python Full Stack Web Applications with **Django & React**.  
+I'm an **MCA student at Garden City University** building Python Full Stack Web Applications with **Django, FastAPI, MySQL & React**.  
   
 I'm sharpening my problem-solving skills with **Data Structures and Algorithms** and aiming for **Python Developer** roles.  
   
